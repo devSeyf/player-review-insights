@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# scratch output from the daily job-search task
+jobs/
+tools/
